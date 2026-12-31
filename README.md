@@ -2,11 +2,14 @@
   <img src="assets/logo.png" alt="TapTap Platform Agent Plugin" width="128" height="128" />
 </p>
 
-# TapTap Platform Full-Lifecycle AI Agent Plugin (`taptap-agent-plugin` v3.0)
+# TapTap Platform Full-Lifecycle AI Agent Plugin (`taptap-agent-plugin` v3.1)
 
-面向 **TapTap 全生态** 的跨 AI Agent 通用插件与技能包（**1 个产品与增长总控大脑 + 6 大专业执行引擎**），原生兼容 **Antigravity、Claude Code、OpenAI Codex、Cursor、Gemini CLI、OpenCode、Windsurf** 等所有支持 [Agent Skills](https://agentskills.io) 开放规范的 AI 助手。
+面向 **TapTap 全生态** 的跨 AI Agent 通用插件与技能包（**1 个结果导向产品与增长总控大脑 + 6 大专业执行引擎**），原生兼容 **Antigravity、Claude Code、OpenAI Codex、Cursor、Gemini CLI、OpenCode、Windsurf** 等所有支持 [Agent Skills](https://agentskills.io) 开放规范的 AI 助手。
 
-不止是“听令行事的工具插件”，更内置**主动思考的产品与商业化大脑**——围绕 **「人气 · 收入 · 产品体验 · 用户体验」** 四大终极目标，自动感知 **平台在招活动、政策红利、节日与榜单热点、数据漏斗、玩家评价/论坛原声、本地游戏代码** 六大信号，自主推演端到端转化链路，并编排调用下方 6 大执行技能一路落地到代码改造、活动/攻略/公告草稿、商业化调优与买量方案。
+不止是“听令行事的工具插件”，更内置**以「5 大量化结果导向 + 1 条合规信用一票否决底线」驱动的产品与商业化大脑**：
+- **5 大量化结果导向**：`1. 流量与人气` · `2. 留存与产品力（游戏内）` · `3. 净收入与 ROI` · `4. 口碑与社区粘性（游戏外）` · `5. 落地效率与复利`
+- **1 条一票否决底线**：`0. 合规与平台信用`（0 违规、0 限流、稳信用分、一次过审）
+- **阶段动态权重 & 冲突裁决**：按预约/测试期、首发冲榜期、长线放量期、评分/限流危机期自动调整权重并裁决指标冲突，扫描 6 大信号（平台在招活动、政策红利、节日与榜单热点、经营数据漏斗、玩家评价/论坛原声、本地游戏代码）后自主推演 5 段式端到端转化链路，并编排调用下方 6 大执行技能落地。
 
 ---
 

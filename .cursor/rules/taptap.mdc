@@ -1,14 +1,14 @@
 ---
-description: TapTap platform full-lifecycle Growth Brain + 6 Execution Skills (Popularity, Revenue, Product UX, Player UX, TapSDK v4, Maker Lua, Publishing, 24 CLI LiveOps, TapAD, REP, Tapu, Dirichlet IAA, IAP, Premium, Creator Center)
+description: TapTap platform full-lifecycle 5+1 Outcome Growth Brain + 6 Execution Skills (TapSDK v4, Maker Lua, Publishing, 24 CLI LiveOps, TapAD, REP, Tapu, Dirichlet IAA, IAP, Premium, Creator Center)
 alwaysApply: false
 ---
 
-# TapTap Platform Routing & Red Lines (Cursor · v3.0)
+# TapTap Platform Routing & Red Lines (Cursor · v3.1)
 
-This suite combines **1 Strategic Growth Brain** + **6 Execution Skills**:
+This suite combines **1 Outcome-Driven Strategic Growth Brain** + **6 Execution Skills**:
 
 1. **Open-ended product/business goals** ("grow popularity/revenue", "diagnose metrics & reviews", "leverage TapTap events, policies, or trends", "plan next version + campaigns + guides"):
-   - Load `skills/taptap-growth-brain/SKILL.md` FIRST to scan live signals, run 4-pillar diagnosis (Popularity / Revenue / Product Experience / Player UX), design concrete end-to-end conversion chains, and orchestrate execution.
+   - Load `skills/taptap-growth-brain/SKILL.md` FIRST to scan live signals, apply the **5+1 Outcome Model** (Traffic / In-Game Product Retention / Net Revenue & ROI / Reputation & Community / Execution Efficiency + Compliance/Safety veto) with stage-based dynamic weights and conflict arbitration, design concrete 5-step conversion chains, and orchestrate execution.
 2. **Targeted execution** (identify format `Maker Lua` / `mini_app` / `h5` / `apk` / `iOS` / `windows` first; never mix APIs across runtimes):
    - `taptap-dev-docs` — Official docs (`llms.txt` / `create/index.md`), TapSDK v4, Server API, MiniGame/H5 integration, CLI & MCP setup
    - `taptap-maker-player-data` — Maker Lua leaderboards, nicknames, cloud saves, rewarded video ads
