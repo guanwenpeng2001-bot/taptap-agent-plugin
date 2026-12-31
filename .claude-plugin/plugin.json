@@ -1,7 +1,7 @@
 {
   "name": "taptap",
-  "version": "2.0.0",
-  "description": "Universal TapTap platform full-lifecycle plugin & skill pack: TapSDK v4/Server API/MiniGame/H5 integration, TapTap Maker(Lua) player data & ads, multi-format publishing/assets/community/whats-new, 24 TapTap CLI live-ops skills, TapAD/S2S attribution/REP/Tapu promotion, and Dirichlet IAA/IAP/Premium/Creator monetization.",
+  "version": "3.0.0",
+  "description": "Universal TapTap full-lifecycle AI Agent plugin (1 Growth Brain + 6 Execution Skills): autonomous product/growth strategist optimizing popularity, revenue, product quality & player UX across platform events, policies, trends, analytics, reviews & code, paired with TapSDK v4, Maker Lua, multi-format publishing, 24 CLI live-ops skills, TapAD/S2S/REP/Tapu, and Dirichlet IAA/IAP/Premium/Creator monetization.",
   "homepage": "https://developer.taptap.cn/docs",
   "repository": "https://github.com/guanwenpeng2001-bot/taptap-agent-plugin",
   "license": "MIT",
@@ -13,6 +13,7 @@
     "tapad",
     "dirichlet",
     "game-dev",
+    "growth-strategy",
     "liveops",
     "agent-skills"
   ]

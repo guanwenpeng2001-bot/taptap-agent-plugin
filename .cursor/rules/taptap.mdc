@@ -1,18 +1,19 @@
 ---
-description: TapTap platform full-lifecycle routing and safety guardrails (TapSDK v4, Maker Lua, Publishing, LiveOps, TapAD, REP, Tapu, Dirichlet IAA, IAP, Premium, Creator Center)
+description: TapTap platform full-lifecycle Growth Brain + 6 Execution Skills (Popularity, Revenue, Product UX, Player UX, TapSDK v4, Maker Lua, Publishing, 24 CLI LiveOps, TapAD, REP, Tapu, Dirichlet IAA, IAP, Premium, Creator Center)
 alwaysApply: false
 ---
 
-# TapTap Platform Routing & Red Lines (Cursor)
+# TapTap Platform Routing & Red Lines (Cursor · v3.0)
 
-When handling any TapTap development, publishing, store assets, community, analytics, reviews, campaigns, TapAD ad buying, S2S attribution, REP/Tapu marketing, IAA/IAP/Premium monetization, or Creator Center task:
+This suite combines **1 Strategic Growth Brain** + **6 Execution Skills**:
 
-1. Identify the game format (`Maker Lua`, `mini_app`, `h5`, `apk`/`iOS`/`windows`) and task stage first — never mix APIs across TapTap Maker Lua, TapSDK v4, TapSDK v2/v3, TapTap MiniGame, WeChat MiniGame, and Dirichlet SSP.
-2. Load the corresponding skill under `skills/`:
+1. **Open-ended product/business goals** ("grow popularity/revenue", "diagnose metrics & reviews", "leverage TapTap events, policies, or trends", "plan next version + campaigns + guides"):
+   - Load `skills/taptap-growth-brain/SKILL.md` FIRST to scan live signals, run 4-pillar diagnosis (Popularity / Revenue / Product Experience / Player UX), design concrete end-to-end conversion chains, and orchestrate execution.
+2. **Targeted execution** (identify format `Maker Lua` / `mini_app` / `h5` / `apk` / `iOS` / `windows` first; never mix APIs across runtimes):
    - `taptap-dev-docs` — Official docs (`llms.txt` / `create/index.md`), TapSDK v4, Server API, MiniGame/H5 integration, CLI & MCP setup
    - `taptap-maker-player-data` — Maker Lua leaderboards, nicknames, cloud saves, rewarded video ads
    - `taptap-release-ops` — Game creation, qualifications, package uploads, H5 trial packages, review submission, store assets, forum & `whats-new` pinning
    - `taptap-liveops-growth` — 24 `@taptap/cli` skills: metrics, public charts, reviews/complaints, push, campaigns, test plans, traffic limits, member permissions
    - `taptap-ads-promotion` — TapAD campaigns/placements/bidding/creative red lines, SDK & S2S attribution (`dcc.iem.taptap.cn`), 30-min simulation test, REP, Tapu
    - `taptap-monetization-creator` — Dirichlet/TapADN IAA, Incentive Plan, TapTap IAP, Premium/DLC/DRM, Creator Center
-3. Always lock `developerId` and `appId` (prompt user if multiple vendors/games exist), use read-before-write with `expected` + `--dry-run` + unique `--idempotency-key`, pass JSON via UTF-8 no-BOM `@file.json` on Windows PowerShell, never expose tokens/secrets/PII, and pause for human approval on irreversible reviews, spending, invoicing, or withdrawals.
+3. Always lock `developerId` and `appId`, use read-before-write with `expected` + `--dry-run` + unique `--idempotency-key`, pass JSON via UTF-8 no-BOM `@file.json` on Windows PowerShell, never expose tokens/secrets/PII, and pause for human approval on irreversible reviews, pushes, spending, invoicing, or withdrawals.

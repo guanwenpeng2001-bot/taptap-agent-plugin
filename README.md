@@ -2,16 +2,22 @@
   <img src="assets/logo.png" alt="TapTap Platform Agent Plugin" width="128" height="128" />
 </p>
 
-# TapTap Platform Full-Lifecycle AI Agent Plugin (`taptap-agent-plugin`)
+# TapTap Platform Full-Lifecycle AI Agent Plugin (`taptap-agent-plugin` v3.0)
 
-面向 **TapTap 全生态** 的跨 AI Agent 通用插件与技能包（v2.0.0），同时兼容 **Antigravity、Claude Code、OpenAI Codex、Cursor、Gemini CLI、OpenCode、Windsurf** 等所有支持 [Agent Skills](https://agentskills.io) 开放规范的 AI 编程与运营助手。
+面向 **TapTap 全生态** 的跨 AI Agent 通用插件与技能包（**1 个产品与增长总控大脑 + 6 大专业执行引擎**），原生兼容 **Antigravity、Claude Code、OpenAI Codex、Cursor、Gemini CLI、OpenCode、Windsurf** 等所有支持 [Agent Skills](https://agentskills.io) 开放规范的 AI 助手。
 
-完整覆盖 TapTap 六大端口（用户端 / 创作者中心 / TapTap 制造 Maker / 开发者中心控制台 / TapAD 推广平台 / REP · 塔噗 · Dirichlet · TapDB 增长与变现生态），打通 **研发接入 → 发版与素材公告 → 24 项 CLI 线上维护 → TapAD/REP/塔噗买量营销 → IAA/IAP/买断商业化与创作者中心变现** 全闭环。
+不止是“听令行事的工具插件”，更内置**主动思考的产品与商业化大脑**——围绕 **「人气 · 收入 · 产品体验 · 用户体验」** 四大终极目标，自动感知 **平台在招活动、政策红利、节日与榜单热点、数据漏斗、玩家评价/论坛原声、本地游戏代码** 六大信号，自主推演端到端转化链路，并编排调用下方 6 大执行技能一路落地到代码改造、活动/攻略/公告草稿、商业化调优与买量方案。
 
 ---
 
-## 六大核心技能（Skills）
+## 架构全景：1 大脑 + 6 执行引擎
 
+### 顶层决策与编排大脑（Brain Layer）
+| Skill | 核心定位 | 自动闭环能力 |
+|---|---|---|
+| [`taptap-growth-brain`](skills/taptap-growth-brain/SKILL.md) | **产品与商业化增长总控大脑** | **Sense → Diagnose → Chain → Execute**：扫描 6 大信号（平台招募活动 / 政策红利 / 节日与榜单热点 / 经营数据 / 玩家评价与论坛 / 游戏源码）→ 做「人气/收入/产品体验/用户体验」四维杠杆诊断 → 产出端到端 5 段式转化链路 → 自动拆分研发/运营/买量/变现任务并编排下方 6 大执行引擎落地 |
+
+### 底层 6 大专业执行引擎（Execution Layer）
 | Skill | 覆盖业务与端口 | 核心能力 |
 |---|---|---|
 | [`taptap-dev-docs`](skills/taptap-dev-docs/SKILL.md) | 研发接入与全端地图 | 官方实时文档索引（`llms.txt` / `create/index.md`）、TapSDK v4（Unity/UE5/Android/iOS/C++）、服务端 API、小游戏、H5、TapPlay/云玩/模拟器、审核合规与 CLI/MCP 环境搭建 |
@@ -23,11 +29,9 @@
 
 ---
 
-## 跨 AI Agent 安装方式
+## 跨 AI Agent 一键安装
 
-本仓库按开放标准组织，内置各主流 Agent 的原生入口文件：
-
-| AI Agent | 仓库内置原生适配文件 | 一键安装方式 |
+| AI Agent | 仓库内置原生适配文件 | 一键安装命令 |
 |---|---|---|
 | **Antigravity** | `plugin.json` + `rules/AGENTS.md` + `skills/*` + `assets/logo.png` | Windows: `.\scripts\install.ps1 -Target antigravity`<br>macOS/Linux: `./scripts/install.sh --target antigravity` |
 | **Claude Code** | `.claude-plugin/plugin.json` + `.claude-plugin/marketplace.json` + `CLAUDE.md` + `skills/*` | 作为插件加载本仓库，或运行：<br>`.\scripts\install.ps1 -Target claude` / `./scripts/install.sh --target claude` |
@@ -41,7 +45,7 @@
 
 ## 底层命令行与 MCP 准备（按需）
 
-1. **安装并登录 `@taptap/cli`**（打通建游、发版、素材、公告、数据、评价、活动、小游戏/H5 调试等 24 项实操能力）：
+1. **安装并登录 `@taptap/cli`**（打通建游、发版、素材、公告、数据、评价、平台招募活动、小游戏/H5 调试等 24 项实操能力）：
    ```bash
    # 安装（中国大陆可加 --registry=https://registry.npmmirror.com/ 加速）
    npm i -g @taptap/cli
@@ -56,13 +60,11 @@
 
 ---
 
-## 核心安全与风控红线
+## 典型开箱即用提问示例
 
-- **严禁跨体系混写 API**：Maker Lua、TapSDK v4、TapSDK v2/v3、TapTap 小游戏、微信小游戏、Dirichlet SSP 严格隔离。
-- **动态契约优先**：文档以官方 `llms.txt` / `create/index.md` / `tapaddoc.tapapis.cn` / `ssp.dirichlet.cn/docs` 为准；CLI 以 `taptap-cli skills read` 与 `schema` 为准，绝不编造不存在的接口（如 TapAD 无公开建计划 Marketing API）。
-- **作用域锁与读后写**：外部操作先锁定 `developerId` / `appId`，遵循 `expected` 乐观锁 + `--dry-run` + 唯一 `--idempotency-key` + 写后回读。
-- **高风险操作人工拍板**：登录授权、主体实名、证件与隐私正文、正式提审、线上内容替换、TapAD 充值/建计费计划/改出价预算/开票、激励计划改分成比例、提现与电子结算单均需人工确认。
-- **凭证与隐私脱敏**：严禁打印或提交 Token、Client Token、ServerSecret、手机号、完整玩家 UID 或云档正文。
+- **全局战略与自动策划**：*“帮我全面体检这款游戏最近 30 天的数据、评价、论坛和当前在招平台活动，从人气、收入、产品体验和用户体验四维出下个月的转化链路，并先把攻略和活动草稿建好。”*
+- **版本发版“一鱼多吃”**：*“我刚提交了新版本代码，帮我整理更新亮点、打包自测提审，并一次性起草论坛更新公告、详情页 7 天置顶、新玩法攻略和官方 Push 文案。”*
+- **商业化与买量增长**：*“结合我们当前无版号 H5 / 有版号手游形态，帮我设计不伤评分的 IAA/IAP 变现方案、激励点数换 REP 流量金策略，以及 TapAD 归因联调方案。”*
 
 ---
 

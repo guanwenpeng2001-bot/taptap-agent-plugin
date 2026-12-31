@@ -1,14 +1,14 @@
 {
   "name": "taptap",
   "displayName": "TapTap 平台全栈助手",
-  "version": "2.0.0",
-  "description": "TapTap 全生态广度+深度一体化插件：覆盖 TapSDK v4/服务端 API/小游戏/H5 研发接入、TapTap Maker(Lua) 数据与广告、多形态建游/传包/H5离线试玩/提审/素材与社区公告、24 项 CLI 线上维护与自然增长、TapAD 买量投放/S2S归因/REP换量/塔噗内容营销，以及 IAA(Dirichlet)/IAP/买断DLC/激励计划与创作者中心变现运营。",
+  "version": "3.0.0",
+  "description": "TapTap 全生态「1 大脑 + 6 执行引擎」全栈插件：内置产品与商业化增长总控大脑（围绕人气、收入、产品体验、用户体验自动感知平台活动/政策/热点/数据/评价与代码，推演端到端转化链路并自动编排实施），叠加 TapSDK v4/小游戏/H5/Maker Lua 研发、多形态发版与试玩包、24 项 CLI 运维、TapAD/S2S/REP/塔噗买量营销，以及 Dirichlet IAA/IAP/买断/创作者中心变现。",
   "logo": "assets/logo.png",
   "homepage": "https://developer.taptap.cn/docs",
   "repository": "https://github.com/guanwenpeng2001-bot/taptap-agent-plugin",
   "suggestedPrompts": [
+    "帮我全面体检这款游戏的数据、评价和平台在招活动，规划提升人气和收入的转化链路并生成草稿",
     "帮我接入 TapTap 登录/云存档/排行榜，或排查 Maker Lua 数据与广告问题",
-    "把当前游戏打包上传、核对素材并提审，或配置商店更新公告与平台活动",
-    "帮我规划 TapAD 买量投放与 S2S 归因联调，或配置 Dirichlet IAA / IAP / REP 换量方案"
+    "把当前游戏打包上传提审并串联全套更新公告/攻略/推送，或规划 TapAD/REP/IAA 商业化增长"
   ]
 }
