@@ -1,0 +1,19 @@
+{
+  "name": "taptap",
+  "version": "2.0.0",
+  "description": "Universal TapTap platform full-lifecycle plugin & skill pack: TapSDK v4/Server API/MiniGame/H5 integration, TapTap Maker(Lua) player data & ads, multi-format publishing/assets/community/whats-new, 24 TapTap CLI live-ops skills, TapAD/S2S attribution/REP/Tapu promotion, and Dirichlet IAA/IAP/Premium/Creator monetization.",
+  "homepage": "https://developer.taptap.cn/docs",
+  "repository": "https://github.com/guanwenpeng2001-bot/taptap-agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "taptap",
+    "tapsdk",
+    "taptap-cli",
+    "taptap-maker",
+    "tapad",
+    "dirichlet",
+    "game-dev",
+    "liveops",
+    "agent-skills"
+  ]
+}

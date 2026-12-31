@@ -1,0 +1,13 @@
+{
+  "name": "taptap-agent-plugin",
+  "owner": {
+    "name": "guanwenpeng2001-bot"
+  },
+  "plugins": [
+    {
+      "name": "taptap",
+      "source": "./",
+      "description": "TapTap platform full-lifecycle plugin & 6-skill suite covering SDK integration, Maker Lua, multi-format publishing, 24 CLI live-ops skills, TapAD/REP/Tapu marketing, and IAA/IAP/Premium/Creator monetization."
+    }
+  ]
+}
