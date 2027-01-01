@@ -1,8 +1,8 @@
 {
   "name": "taptap",
   "displayName": "TapTap 平台全栈助手",
-  "version": "4.0.0",
-  "description": "TapTap 全生态「1 大脑 + 6 执行引擎 + 5 件套工程工具链」v4.0 全栈插件：先落盘诊断与执行门禁清单，内置 5+1 量化结果导向大脑、五形态本地红线预检、运行态/契约冒烟测试、`game-creative-studio` v3.0 delivery.json 双向交接与反派单、以及 24 项 CLI 运维、TapAD/REP/塔噗与 IAA/IAP/买断/创作者变现。",
+  "version": "4.1.0",
+  "description": "TapTap 全生态「主动运营主理人（平台×创作者双向飞轮）+ 6 执行引擎 + 6 件套工程工具链」v4.1 全栈插件：既服务游戏开发者，也深度服务内容创作者（评测/攻略/视频/分享引流），内置主动三方提单引擎（产品迭代单 / 直连 game-creative-studio v3.1 作战单 / 创作者一鱼四吃变现 Brief）、同品类竞品 4 维盯盘、14 天节日与平台活动雷达、周度自动巡检与衰退换血告警，以及五形态本地预检与 24 项 CLI 运维。",
   "logo": "assets/logo.png",
   "homepage": "https://developer.taptap.cn/docs",
   "repository": "https://github.com/guanwenpeng2001-bot/taptap-agent-plugin",

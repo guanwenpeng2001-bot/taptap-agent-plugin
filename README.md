@@ -2,11 +2,11 @@
   <img src="assets/logo.png" alt="TapTap Platform Agent Plugin" width="128" height="128" />
 </p>
 
-# TapTap Platform Full-Lifecycle AI Agent Plugin (`taptap-agent-plugin` v4.0)
+# TapTap Platform Full-Lifecycle AI Agent Plugin (`taptap-agent-plugin` v4.1)
 
 面向 **TapTap 全生态** 的跨 AI Agent 通用插件与技能包（**1 个结果导向产品与增长总控大脑 + 6 大专业执行引擎 + 5 件套零依赖工程闸门 + `game-creative-studio` v3.0 双向联调**），原生兼容 **Antigravity、Claude Code、OpenAI Codex、Cursor、Gemini CLI、OpenCode、Windsurf** 等所有支持 [Agent Skills](https://agentskills.io) 开放规范的 AI 助手。
 
-### v4.0 核心工程升级（对标 `game-creative-studio` v3.0 标杆）
+### v4.1 核心工程升级（对标 `game-creative-studio` v3.0 标杆）
 - **策略先行硬门禁**：强制先落盘 `01_channel_diagnosis.md` 与 `02_execution_checklist.md`，未落盘由 `verify-and-package.mjs` 直接阻断。
 - **5 件套零依赖工程工具链**（`skills/taptap-release-ops/scripts/`）：`probe-env.mjs`（CLI/登录态/脱敏探测）· `scaffold-adapter.mjs`（H5 / `mini_app` / Maker Lua / Unity TapSDK v4 防坑脚手架）· `preflight-check.mjs`（五形态静态红线+真像素+ZIP 洁净度检查）· `smoke-verify.mjs`（运行态 Mock 验证防吞奖/首读锁/节流/Lua 契约）· `verify-and-package.mjs`（总闸门 + `HUMAN_APPROVAL_GATE.md`）。
 - **宣发工坊双向联动**：直读 `game-creative-studio` v3.0 `delivery.json` 做二进制真像素验收与 `trailer`/`gameplay_demo_video` 去重校验，输出 `taptap-upload-plan.json`，缺图自动反派 `creative-request.json`。

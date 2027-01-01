@@ -19,7 +19,8 @@ description: 在 TapTap 各类游戏项目（H5、Tap 小游戏、Android APK、
 ## v4.0 本地 5 件套工程工具链（位于本技能 `scripts/` 目录）
 
 发版、接入或素材入库前，优先运行以下零依赖 Node.js 18+ 脚本拿真实证据，禁止口头“看起来没问题”：
-- `node scripts/probe-env.mjs --json` — 环境、`taptap-cli` 登录态与 `game-creative-studio` 探测（自动脱敏）
+- `node scripts/proactive-ops-engine.mjs --dir <dir> --role both --out <opsDir> --json — **主动运营中枢（双向飞轮 / 三方提单 / 竞品盯盘 / 衰退预警与周巡检）**
+- `` — 环境、`taptap-cli` 登录态与 `game-creative-studio` 探测（自动脱敏）
 - `node scripts/scaffold-adapter.mjs --form h5|mini_app|maker|unity --out <dir>` — 生成防坑适配层模板
 - `node scripts/preflight-check.mjs --dir <dir> --form auto [--has-isbn] --json` — 五形态静态红线预检
 - `node scripts/smoke-verify.mjs --dir <dir> --json` — 激励视频 `isEnded`/云档首读锁/Maker Lua 契约冒烟验证

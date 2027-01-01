@@ -293,10 +293,100 @@ try {
     });
   }
 
+  // 8. proactive-ops-engine.mjs: dual-sided flywheel + decay watchdog + Creative Studio v3.1 intake loop
+  test('proactive-ops-engine.mjs generates 7 GM artifacts, detects metric decay vs prev snapshot & passes Creative Studio v3.1 intake', () => {
+    const ops1 = path.join(tmpRoot, 'ops-week1');
+    const r1 = runNode('proactive-ops-engine.mjs', [
+      '--dir',
+      h5Dir,
+      '--game-name',
+      '沙漠小镇',
+      '--role',
+      'both',
+      '--stage',
+      'growth',
+      '--date',
+      '2027-01-20',
+      '--monthly-revenue',
+      '50000',
+      '--out',
+      ops1,
+      '--json',
+    ]);
+    assert.equal(r1.status, 0, r1.stdout + r1.stderr);
+    const j1 = JSON.parse(r1.stdout);
+    assert.equal(j1.ok, true);
+    assert.ok(fs.existsSync(j1.outputs.flywheel_md));
+    assert.ok(fs.existsSync(j1.outputs.product_demand_json));
+    assert.ok(fs.existsSync(j1.outputs.creative_demand_json));
+    assert.ok(fs.existsSync(j1.outputs.creator_incentive_brief));
+    assert.ok(fs.existsSync(j1.outputs.revenue_reinvest_json));
+    assert.ok(fs.existsSync(j1.outputs.competitor_watch_md));
+    assert.ok(fs.existsSync(j1.outputs.patrol_snapshot));
+
+    // Week 2 decay watchdog test (CTR -25%, rating -0.4, creator posts -50%)
+    const decayedMetrics = path.join(tmpRoot, 'decayed.json');
+    fs.writeFileSync(
+      decayedMetrics,
+      JSON.stringify({
+        rating: 7.7,
+        ctr_pct: 3.1,
+        cvr_pct: 19.0,
+        weekly_impressions: 8000,
+        weekly_creator_posts: 2,
+        d1_retention_pct: 28.0,
+      }),
+    );
+    const ops2 = path.join(tmpRoot, 'ops-week2');
+    const r2 = runNode('proactive-ops-engine.mjs', [
+      '--dir',
+      h5Dir,
+      '--game-name',
+      '沙漠小镇',
+      '--role',
+      'creator',
+      '--prev-snapshot',
+      j1.outputs.patrol_snapshot,
+      '--metrics',
+      decayedMetrics,
+      '--out',
+      ops2,
+      '--json',
+    ]);
+    assert.equal(r2.status, 0, r2.stdout + r2.stderr);
+    const j2 = JSON.parse(r2.stdout);
+    assert.ok(j2.decay_alerts_count >= 3, `Expected >=3 decay alerts, got ${j2.decay_alerts_count}`);
+    assert.ok(j2.trigger_reasons.includes('ctr_decay_refresh'));
+    assert.ok(j2.trigger_reasons.includes('rating_crisis_hotfix'));
+
+    // End-to-end closed-loop verification with game-creative-studio v3.1 intake_channel_demand.py
+    const intakeScript = path.resolve(
+      repoRoot,
+      '..',
+      'game-creative-studio-agent-plugin',
+      'skills',
+      'creative-director-brain',
+      'scripts',
+      'intake_channel_demand.py',
+    );
+    if (fs.existsSync(intakeScript)) {
+      const intakeOut = path.join(tmpRoot, 'gcs-intake');
+      const pyRes = spawnSync(
+        process.platform === 'win32' ? 'python' : 'python3',
+        [intakeScript, '--demand', j1.outputs.creative_demand_json, '--out', intakeOut, '--json'],
+        { encoding: 'utf8' },
+      );
+      assert.equal(pyRes.status, 0, pyRes.stdout + pyRes.stderr);
+      const pj = JSON.parse(pyRes.stdout);
+      assert.equal(pj.ok, true);
+      assert.ok(pj.queue_count >= 4);
+    }
+  });
+
   if (process.exitCode) {
-    console.error(`\nTAPTAP v4.0 TESTS FAILED (passed=${passed}).`);
+    console.error(`\nTAPTAP v4.1 TESTS FAILED (passed=${passed}).`);
   } else {
-    console.log(`\nALL ${passed} TAPTAP v4.0 TESTS PASSED.`);
+    console.log(`\nALL ${passed} TAPTAP v4.1 TESTS PASSED.`);
   }
 } finally {
   fs.rmSync(tmpRoot, { recursive: true, force: true });
