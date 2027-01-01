@@ -1,14 +1,14 @@
 {
   "name": "taptap",
   "displayName": "TapTap 平台全栈助手",
-  "version": "3.1.0",
-  "description": "TapTap 全生态「1 大脑 + 6 执行引擎」全栈插件：内置 5+1 量化结果导向大脑（流量人气、留存产品力、净收入与 ROI、口碑社区、落地效率与复利 + 合规信用一票否决底线与阶段动态权重），自动感知平台活动/政策/热点/数据/评价与源码并编排 6 大执行技能落地研发、发版、24 项 CLI 运维、TapAD/REP/塔噗与 IAA/IAP/买断/创作者变现。",
+  "version": "4.0.0",
+  "description": "TapTap 全生态「1 大脑 + 6 执行引擎 + 5 件套工程工具链」v4.0 全栈插件：先落盘诊断与执行门禁清单，内置 5+1 量化结果导向大脑、五形态本地红线预检、运行态/契约冒烟测试、`game-creative-studio` v3.0 delivery.json 双向交接与反派单、以及 24 项 CLI 运维、TapAD/REP/塔噗与 IAA/IAP/买断/创作者变现。",
   "logo": "assets/logo.png",
   "homepage": "https://developer.taptap.cn/docs",
   "repository": "https://github.com/guanwenpeng2001-bot/taptap-agent-plugin",
   "suggestedPrompts": [
-    "按 5+1 结果导向全面体检这款游戏的数据、评价、论坛和在招平台活动，出端到端转化链路和可执行草稿",
-    "帮我接入 TapTap 登录/云存档/排行榜，或排查 Maker Lua 数据与广告问题",
+    "按 5+1 结果导向全面体检这款游戏的数据、评价、论坛、本地代码与在招平台活动，先落盘诊断文档再出端到端转化链路",
+    "用 v4.0 工具链对当前项目跑五形态预检与运行态冒烟，消费宣发工坊 delivery.json 生成 TapTap 安全上传预演计划",
     "把当前游戏打包上传提审并串联全套更新公告/攻略/推送，或规划 TapAD/REP/IAA 商业化增长"
   ]
 }

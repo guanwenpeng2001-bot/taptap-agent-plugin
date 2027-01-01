@@ -3,12 +3,12 @@ description: TapTap platform full-lifecycle 5+1 Outcome Growth Brain + 6 Executi
 alwaysApply: false
 ---
 
-# TapTap Platform Routing & Red Lines (Cursor · v3.1)
+# TapTap Platform Routing & Red Lines (Cursor · v4.0)
 
-This suite combines **1 Outcome-Driven Strategic Growth Brain** + **6 Execution Skills**:
+This suite combines **1 Outcome-Driven Strategic Growth Brain** + **6 Execution Skills** + **5 Zero-Dep Engineering Gate Scripts** (`skills/taptap-release-ops/scripts/`):
 
-1. **Open-ended product/business goals** ("grow popularity/revenue", "diagnose metrics & reviews", "leverage TapTap events, policies, or trends", "plan next version + campaigns + guides"):
-   - Load `skills/taptap-growth-brain/SKILL.md` FIRST to scan live signals, apply the **5+1 Outcome Model** (Traffic / In-Game Product Retention / Net Revenue & ROI / Reputation & Community / Execution Efficiency + Compliance/Safety veto) with stage-based dynamic weights and conflict arbitration, design concrete 5-step conversion chains, and orchestrate execution.
+1. **Open-ended product/business goals & release audits** ("grow popularity/revenue", "diagnose metrics & reviews", "prepare release"):
+   - Load `skills/taptap-growth-brain/SKILL.md` FIRST, persist `01_channel_diagnosis.md` & `02_execution_checklist.md`, apply the **5+1 Outcome Model**, then run the 5-script toolchain (`probe-env.mjs`, `scaffold-adapter.mjs`, `preflight-check.mjs`, `smoke-verify.mjs`, `verify-and-package.mjs` with `--creative-delivery` for `game-creative-studio` v3.0 `delivery.json` handoff).
 2. **Targeted execution** (identify format `Maker Lua` / `mini_app` / `h5` / `apk` / `iOS` / `windows` first; never mix APIs across runtimes):
    - `taptap-dev-docs` — Official docs (`llms.txt` / `create/index.md`), TapSDK v4, Server API, MiniGame/H5 integration, CLI & MCP setup
    - `taptap-maker-player-data` — Maker Lua leaderboards, nicknames, cloud saves, rewarded video ads

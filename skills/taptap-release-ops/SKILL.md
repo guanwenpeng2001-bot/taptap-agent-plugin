@@ -11,8 +11,19 @@ description: 在 TapTap 各类游戏项目（H5、Tap 小游戏、Android APK、
 |---|---|
 | 建游、题材风险初筛（`taptap-game-content-review`）、多形态构建/传包、H5 离线试玩包（`taptap-trial`）、测试码、资质体检、绑包与提审 | [版本与审核](references/release.md) |
 | 图标、横竖封面、宣传图、实机截图、视频、素材入库或写入商店草稿 | [素材制作与上传](references/materials.md) |
+| 与 `game-creative-studio` v3.0 双向交接（消费 `delivery.json` + 反向生成 `creative-request.json`） | [宣发工坊双向交接协议](references/creative-studio-handoff.md) |
+| TapTap 过审拒审 Top 20 排雷清单、PREAUDIT 与资质合规红线 | [过审拒审 Top 20 排雷协议](references/review-rejection-top20.md) |
 | 写公告、创建帖子草稿、官方发布、详情页公告与置顶 | [社区与公告](references/community.md) |
 | CLI 首次安装/登录、自动升级与 Maker MCP 更新异常处理 | [安装与更新处理](references/updates.md) |
+
+## v4.0 本地 5 件套工程工具链（位于本技能 `scripts/` 目录）
+
+发版、接入或素材入库前，优先运行以下零依赖 Node.js 18+ 脚本拿真实证据，禁止口头“看起来没问题”：
+- `node scripts/probe-env.mjs --json` — 环境、`taptap-cli` 登录态与 `game-creative-studio` 探测（自动脱敏）
+- `node scripts/scaffold-adapter.mjs --form h5|mini_app|maker|unity --out <dir>` — 生成防坑适配层模板
+- `node scripts/preflight-check.mjs --dir <dir> --form auto [--has-isbn] --json` — 五形态静态红线预检
+- `node scripts/smoke-verify.mjs --dir <dir> --json` — 激励视频 `isEnded`/云档首读锁/Maker Lua 契约冒烟验证
+- `node scripts/verify-and-package.mjs --dir <dir> --docs-dir <docs> [--creative-delivery <delivery.json>] --out <out>` — 总闸门验收、消费 `delivery.json` 生成 `taptap-upload-plan.json` 与 `creative-request.json`，产出 `HUMAN_APPROVAL_GATE.md`
 
 ## 按需检查与更新工具
 

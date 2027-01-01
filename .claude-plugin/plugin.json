@@ -1,7 +1,7 @@
 {
   "name": "taptap",
-  "version": "3.1.0",
-  "description": "Universal TapTap full-lifecycle AI Agent plugin (1 Outcome-Driven Growth Brain + 6 Execution Skills): optimizes 5+1 measurable outcomes (Traffic, Product Retention, Net Revenue & ROI, Reputation & Community, Execution Efficiency + Safety/Compliance veto & stage-based weights) across SDK/Maker dev, publishing, 24 CLI live-ops, TapAD/S2S/REP/Tapu, and Dirichlet IAA/IAP/Premium/Creator monetization.",
+  "version": "4.0.0",
+  "description": "Universal TapTap full-lifecycle AI Agent plugin v4.0 (1 Outcome-Driven Growth Brain + 6 Execution Skills + 5 Zero-Dep Engineering Scripts + Bidirectional game-creative-studio delivery.json Handoff + Automated Pos/Neg Test Suite): enforces strategy-first docs, 5-form-factor static & runtime verification, 24 CLI live-ops, TapAD/S2S/REP/Tapu, and Dirichlet IAA/IAP/Premium/Creator monetization.",
   "homepage": "https://developer.taptap.cn/docs",
   "repository": "https://github.com/guanwenpeng2001-bot/taptap-agent-plugin",
   "license": "MIT",

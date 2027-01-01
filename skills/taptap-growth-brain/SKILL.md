@@ -22,6 +22,7 @@ description: TapTap 全能产品与增长总控大脑（战略层与自动编排
 | 思考与决策阶段 | 按需阅读 |
 |---|---|
 | **5+1 量化结果导向矩阵、阶段动态权重表、目标冲突裁决规则** | [5+1 结果导向与冲突裁决手册](references/four-pillars-diagnosis.md) |
+| **策略先行落盘标准、5 件套本地工程闸门与人工拍板门禁** | [策略先行与硬闸门执行协议](references/strategy-and-gate-protocol.md) |
 | 从平台活动、政策红利、节日/榜单热点、玩家原声、源码形态推演完整转化链路 | [六大信号感知与转化链路库](references/signals-and-chains.md) |
 | 将转化链路自动拆解为研发/运营/买量/变现任务，编排调用 6 大执行技能落地 | [跨技能自动编排与落地流水线](references/orchestration-playbooks.md) |
 

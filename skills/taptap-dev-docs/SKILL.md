@@ -14,6 +14,7 @@ description: TapTap 全平台生态地图、最新官方开发者文档实时查
 |---|---|
 | 了解 TapTap 各端（用户/创作者/Maker/开发者控制台/TapAd/REP/塔噗/TapDB）与功能位置 | [全平台生态地图](references/platform-map.md) |
 | 查找 TapSDK v4、服务端 API、小游戏、H5、合规与审核政策的精确文档链接 | [官方文档索引与专题路由](references/docs-index.md) |
+| H5 / Tap 小游戏 / Maker Lua / Unity·UE5·APK·PC 多引擎接入与性能优化实操基线 | [多引擎接入与性能优化协议](references/engine-and-perf-protocol.md) |
 
 ## 实时文档工作流（绝不凭记忆编造接口）
 
