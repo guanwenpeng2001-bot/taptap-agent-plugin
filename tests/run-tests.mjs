@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * TapTap Agent Plugin v4.0 自动化正反例回归测试套件（零依赖 Node.js 18+）
+ * TapTap Agent Plugin v4.2 自动化正反例回归测试套件（零依赖 Node.js 18+）
  * 用法：node tests/run-tests.mjs
  */
 import assert from 'node:assert/strict';
@@ -264,17 +264,17 @@ try {
     assert.ok(j.errors.some((e) => e.rule === 'tap.creative.duplicate-trailer-gameplay-video'));
   });
 
-  // 7. Real proof-desert-town delivery.json integration test (when present on host)
+  // 7. Real proof-sample-game delivery.json integration test (when present on host)
   const realDelivery = path.resolve(
     repoRoot,
     '..',
     'game-creative-studio-agent-plugin',
     'examples',
-    'proof-desert-town',
+    'proof-sample-game',
     'delivery.json',
   );
   if (fs.existsSync(realDelivery)) {
-    test('verify-and-package.mjs validates REAL game-creative-studio proof-desert-town delivery.json', () => {
+    test('verify-and-package.mjs validates REAL game-creative-studio proof-sample-game delivery.json', () => {
       const out = path.join(tmpRoot, 'out-real-proof');
       const r = runNode('verify-and-package.mjs', [
         '--dir',
@@ -300,7 +300,7 @@ try {
       '--dir',
       h5Dir,
       '--game-name',
-      '沙漠小镇',
+      '示例游戏',
       '--role',
       'both',
       '--stage',
@@ -342,7 +342,7 @@ try {
       '--dir',
       h5Dir,
       '--game-name',
-      '沙漠小镇',
+      '示例游戏',
       '--role',
       'creator',
       '--prev-snapshot',
@@ -384,9 +384,24 @@ try {
   });
 
   if (process.exitCode) {
-    console.error(`\nTAPTAP v4.1 TESTS FAILED (passed=${passed}).`);
+    console.error(`\nTAPTAP v4.2 TESTS FAILED (passed=${passed}).`);
   } else {
-    console.log(`\nALL ${passed} TAPTAP v4.1 TESTS PASSED.`);
+    // De-AI craft lint CLI smoke (positive clean doc + negative AI-slop catch)
+    {
+      const deaiScript = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'skills/taptap-release-ops/scripts/deai-craft-lint.mjs');
+      const deaiTmp = fs.mkdtempSync(path.join(os.tmpdir(), 'deai-test-'));
+      try {
+        fs.writeFileSync(path.join(deaiTmp, 'clean.md'), '# 版本说明\n本次修复第 3 关存档卡顿，帧率从 42 提升到 59。\n');
+        const okRes = spawnSync(process.execPath, [deaiScript, '--dir', deaiTmp, '--strict', '--json'], { encoding: 'utf8' });
+        assert.equal(okRes.status, 0, 'deai-craft-lint should pass on clean doc');
+        fs.writeFileSync(path.join(deaiTmp, 'slop.md'), '# 说明\n全面赋能玩家体验，打造生态闭环，值得一提的是这不仅是一次升级而且是全方位革新！\n');
+        const badRes = spawnSync(process.execPath, [deaiScript, '--dir', deaiTmp, '--strict', '--json'], { encoding: 'utf8' });
+        assert.notEqual(badRes.status, 0, 'deai-craft-lint should reject AI-slop doc');
+      } finally {
+        fs.rmSync(deaiTmp, { recursive: true, force: true });
+      }
+    }
+    console.log(`\nALL ${passed} TAPTAP v4.2 TESTS PASSED.`);
   }
 } finally {
   fs.rmSync(tmpRoot, { recursive: true, force: true });

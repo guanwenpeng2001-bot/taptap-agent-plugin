@@ -39,7 +39,9 @@ install_antigravity() {
   rm -rf "$dest"
   mkdir -p "$dest"
   cp "$REPO_ROOT/plugin.json" "$REPO_ROOT/README.md" "$dest/"
+  [[ -f "$REPO_ROOT/THIRD_PARTY_NOTICES.md" ]] && cp "$REPO_ROOT/THIRD_PARTY_NOTICES.md" "$dest/"
   cp -R "$REPO_ROOT/assets" "$REPO_ROOT/rules" "$SKILLS_SRC" "$dest/"
+  [[ -d "$REPO_ROOT/vendor" ]] && cp -R "$REPO_ROOT/vendor" "$dest/"
   echo "[Antigravity] Installed native plugin -> $dest"
 }
 

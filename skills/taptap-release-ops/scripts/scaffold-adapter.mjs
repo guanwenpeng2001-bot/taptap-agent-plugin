@@ -311,6 +311,10 @@ namespace TapTapAdapter
 
 const filesToWrite = [];
 if (form === 'h5') {
+  filesToWrite.push({
+    rel: 'index.html',
+    content: '<!doctype html>\n<html lang="zh-CN">\n<head>\n  <meta charset="utf-8" />\n  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />\n  <title>TapTap H5 Game</title>\n</head>\n<body>\n  <canvas id="game"></canvas>\n  <script type="module" src="./taptap-h5-adapter.js"></script>\n</body>\n</html>\n',
+  });
   filesToWrite.push({ rel: 'taptap-h5-adapter.js', content: H5_BRIDGE_JS });
   filesToWrite.push({
     rel: '.taptap/payload-template.json',

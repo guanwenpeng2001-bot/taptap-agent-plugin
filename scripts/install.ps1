@@ -51,8 +51,10 @@ function Install-Antigravity {
   New-Item -ItemType Directory -Force -Path $dst | Out-Null
   Copy-Item (Join-Path $repoRoot 'plugin.json') (Join-Path $dst 'plugin.json') -Force
   Copy-Item (Join-Path $repoRoot 'README.md') (Join-Path $dst 'README.md') -Force
+  if (Test-Path (Join-Path $repoRoot 'THIRD_PARTY_NOTICES.md')) { Copy-Item (Join-Path $repoRoot 'THIRD_PARTY_NOTICES.md') (Join-Path $dst 'THIRD_PARTY_NOTICES.md') -Force }
   Copy-DirSafe (Join-Path $repoRoot 'assets') (Join-Path $dst 'assets')
   Copy-DirSafe (Join-Path $repoRoot 'rules') (Join-Path $dst 'rules')
+  if (Test-Path (Join-Path $repoRoot 'vendor')) { Copy-DirSafe (Join-Path $repoRoot 'vendor') (Join-Path $dst 'vendor') }
   Copy-SkillsTo (Join-Path $dst 'skills')
   Write-Host "[Antigravity] Installed native plugin -> $dst" -ForegroundColor Cyan
 }

@@ -4,3 +4,8 @@ Thumbs.db
 *.log
 *.tmp
 node_modules/
+__pycache__/
+*.pyc
+.env
+.env.local
+private.*.key
